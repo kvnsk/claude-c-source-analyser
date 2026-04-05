@@ -1,0 +1,299 @@
+.app {
+  padding-bottom: 3rem;
+}
+
+.header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.muted {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.tools-line {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.panel {
+  background: #1a2332;
+  border: 1px solid #2d3a4f;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.35rem;
+  color: #cbd5e1;
+}
+
+.input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background: #0f1419;
+  color: #e8eaed;
+  font-size: 0.95rem;
+}
+
+.hint {
+  margin: 0.35rem 0 1rem;
+  font-size: 0.8rem;
+}
+
+.checks {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.tools-grid {
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-start;
+}
+
+.tool-unavailable {
+  opacity: 0.55;
+}
+
+.incremental-row {
+  display: block;
+  margin: 0.75rem 0 1rem;
+  font-size: 0.88rem;
+  color: #cbd5e1;
+  cursor: pointer;
+}
+
+.history-section {
+  margin-top: 1rem;
+}
+
+.history-chart-wrap {
+  width: 100%;
+  min-height: 200px;
+}
+
+.export-row {
+  margin: 0.75rem 0 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.link-btn {
+  color: #93c5fd;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+.filter-row {
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.small-label {
+  font-size: 0.8rem;
+}
+
+.select {
+  background: #0f1419;
+  color: #e8eaed;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 0.35rem 0.5rem;
+  font-size: 0.85rem;
+}
+
+.checks label {
+  cursor: pointer;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+.btn {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 0.55rem 1.25rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn.secondary {
+  background: #334155;
+  margin-top: 1rem;
+}
+
+.error {
+  color: #f87171;
+  margin-top: 1rem;
+}
+
+.results {
+  margin-top: 2rem;
+}
+
+.status-bar {
+  margin-bottom: 1rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.status-queued,
+.status-running {
+  background: #422006;
+  color: #fbbf24;
+}
+
+.status-completed {
+  background: #14532d;
+  color: #86efac;
+}
+
+.status-failed {
+  background: #450a0a;
+  color: #fca5a5;
+}
+
+.cards {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.card {
+  background: #1a2332;
+  border: 1px solid #2d3a4f;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  min-width: 120px;
+}
+
+.card-label {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.card-value {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.chart-block {
+  margin: 1.5rem 0;
+  background: #1a2332;
+  border: 1px solid #2d3a4f;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.chart-block h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.file-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.file-item {
+  border: 1px solid #2d3a4f;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+}
+
+.file-row {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem 0.85rem;
+  background: #1a2332;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.file-row:hover {
+  background: #243044;
+}
+
+.file-path {
+  font-family: ui-monospace, monospace;
+  word-break: break-all;
+}
+
+.file-count {
+  flex-shrink: 0;
+  margin-left: 0.75rem;
+  color: #fbbf24;
+  font-weight: 600;
+}
+
+.issues-panel {
+  padding: 0.75rem;
+  background: #0f1419;
+  border-top: 1px solid #2d3a4f;
+}
+
+.issue-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.issue-table th,
+.issue-table td {
+  border-bottom: 1px solid #2d3a4f;
+  padding: 0.4rem 0.5rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.issue-table th {
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+code {
+  background: #243044;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
